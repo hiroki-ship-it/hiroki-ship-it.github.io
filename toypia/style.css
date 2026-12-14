@@ -1,0 +1,17 @@
+:root{--bg:#dbe8fb;--panel:#ffffff;--ink:#2f5597;--muted:#5a83c8;--accent:#ff8a3c;--line:#b8d2f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.8;font-size:15px}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:26px;margin:0;letter-spacing:.04em}
+h2{font-size:18px;margin:30px 0 10px;background:#2f6fd0;color:#fff;border-radius:12px;padding:6px 14px;border:2px dashed rgba(255,255,255,.55);outline:3px solid #2f6fd0}
+h3{font-size:16px;margin:18px 0 4px}
+.muted{color:var(--muted);font-size:13px}
+.card{background:var(--panel);border:2px dashed var(--line);border-radius:16px;padding:12px 16px;margin:12px 0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+nav a{background:#fff;border:2px solid var(--line);color:var(--ink);text-decoration:none;padding:4px 12px;border-radius:999px;font-size:14px;font-weight:bold}
+a{color:#1f6ad0}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}
+th{background:#eef5ff;width:34%}
+ul{padding-left:1.3em}
+hr{border:0;border-top:2px dashed var(--line);margin:40px 0}
